@@ -1,0 +1,6 @@
+{
+  "name": "BioProcess Studio",
+  "description": "Integrated chemical engineering platform for biodiesel process development, simulation, stoichiometric material and energy balance, ASTM/EN quality assessment, ESG evaluation, and MATLAB script generation from waste cooking oil.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
